@@ -1,0 +1,46 @@
+student_id,name,age,gender,department,year_of_study,semester,gpa_previous_sem,living_arrangement,extracurricular_hours_weekly,persona_archetype
+STU001,Aarav Sharma,20,Male,Computer Science,3rd Year,Semester V,8.6,Hostel,3.5,High-Burnout Crunch
+STU002,Ananya Iyer,20,Female,Computer Science,3rd Year,Semester V,9.2,Hostel,5.0,Balanced Achiever
+STU003,Rohan Verma,19,Male,Electronics & Comm.,2nd Year,Semester III,7.8,Day Scholar,4.0,Night-Owl Procrastinator
+STU004,Priya Nair,21,Female,Data Science & AI,4th Year,Semester VII,8.9,PG / Off-Campus,3.0,Exam-Sensitive
+STU005,Kabir Mehta,19,Male,Mechanical Eng.,2nd Year,Semester III,7.4,Hostel,6.5,Steady Moderate
+STU006,Ishita Kulkarni,20,Female,Computer Science,3rd Year,Semester V,8.4,Day Scholar,4.5,Exam-Sensitive
+STU007,Aditya Rao,21,Male,Data Science & AI,4th Year,Semester VII,8.1,Hostel,2.0,High-Burnout Crunch
+STU008,Sneha Chatterjee,18,Female,Biotechnology,1st Year,Semester I,8.8,Hostel,5.5,Balanced Achiever
+STU009,Vikramaditya Singh,21,Male,Civil Eng.,4th Year,Semester VII,7.1,PG / Off-Campus,7.0,Steady Moderate
+STU010,Meera Krishnan,20,Female,Electronics & Comm.,3rd Year,Semester V,9.4,Day Scholar,4.0,Balanced Achiever
+STU011,Arjun Deshmukh,19,Male,Computer Science,2nd Year,Semester III,7.6,Hostel,2.5,Night-Owl Procrastinator
+STU012,Diya Sengupta,20,Female,Biotechnology,3rd Year,Semester V,8.3,PG / Off-Campus,4.0,Exam-Sensitive
+STU013,Siddharth Joshi,22,Male,Mechanical Eng.,4th Year,Semester VII,7.9,Hostel,3.0,High-Burnout Crunch
+STU014,Kavya Reddy,19,Female,Data Science & AI,2nd Year,Semester III,9.0,Hostel,5.0,Balanced Achiever
+STU015,Nikhil Bansal,20,Male,Computer Science,3rd Year,Semester V,7.5,Day Scholar,3.5,Night-Owl Procrastinator
+STU016,Riya Kapoor,18,Female,Electronics & Comm.,1st Year,Semester I,8.2,Hostel,6.0,Steady Moderate
+STU017,Pranav Menon,21,Male,Computer Science,4th Year,Semester VII,8.7,PG / Off-Campus,2.0,High-Burnout Crunch
+STU018,Tanvi Malhotra,20,Female,Civil Eng.,3rd Year,Semester V,7.7,Day Scholar,5.0,Steady Moderate
+STU019,Yashvardhan Tiwari,19,Male,Mechanical Eng.,2nd Year,Semester III,6.9,Hostel,4.5,Night-Owl Procrastinator
+STU020,Aishwarya Pillai,21,Female,Biotechnology,4th Year,Semester VII,9.1,Hostel,4.5,Balanced Achiever
+STU021,Devansh Agarwal,20,Male,Data Science & AI,3rd Year,Semester V,8.0,PG / Off-Campus,3.0,Exam-Sensitive
+STU022,Nandini Bose,19,Female,Computer Science,2nd Year,Semester III,8.5,Day Scholar,5.5,Steady Moderate
+STU023,Harshvardhan Patel,21,Male,Electronics & Comm.,4th Year,Semester VII,7.3,Hostel,1.5,High-Burnout Crunch
+STU024,Sanya Mirza,18,Female,Computer Science,1st Year,Semester I,8.6,Hostel,6.0,Balanced Achiever
+STU025,Karanveer Gill,20,Male,Civil Eng.,3rd Year,Semester V,7.2,PG / Off-Campus,5.0,Steady Moderate
+STU026,Pooja Hegde,21,Female,Electronics & Comm.,4th Year,Semester VII,8.4,Day Scholar,3.5,Exam-Sensitive
+STU027,Vivaan Khanna,19,Male,Data Science & AI,2nd Year,Semester III,7.8,Hostel,2.5,Night-Owl Procrastinator
+STU028,Shruti Deshpande,20,Female,Biotechnology,3rd Year,Semester V,8.9,Day Scholar,5.0,Balanced Achiever
+STU029,Manav Saxena,22,Male,Mechanical Eng.,4th Year,Semester VII,6.8,Hostel,4.0,High-Burnout Crunch
+STU030,Aditi Gokhale,18,Female,Data Science & AI,1st Year,Semester I,8.7,Hostel,5.5,Steady Moderate
+STU031,Reyansh Bhatia,20,Male,Computer Science,3rd Year,Semester V,8.2,PG / Off-Campus,3.0,Exam-Sensitive
+STU032,Zoya Akhtar,19,Non-Binary,Biotechnology,2nd Year,Semester III,8.5,Hostel,6.0,Balanced Achiever
+STU033,Tushar Srivastava,21,Male,Civil Eng.,4th Year,Semester VII,7.0,Day Scholar,3.5,Night-Owl Procrastinator
+STU034,Neha Choudhary,20,Female,Mechanical Eng.,3rd Year,Semester V,8.1,Hostel,4.5,Exam-Sensitive
+STU035,Omkar Sawant,19,Male,Electronics & Comm.,2nd Year,Semester III,7.9,Day Scholar,5.0,Steady Moderate
+STU036,Kritika Jain,21,Female,Computer Science,4th Year,Semester VII,9.3,PG / Off-Campus,4.0,Balanced Achiever
+STU037,Shaurya Mishra,20,Male,Data Science & AI,3rd Year,Semester V,7.4,Hostel,2.0,High-Burnout Crunch
+STU038,Palak Bhardwaj,18,Female,Civil Eng.,1st Year,Semester I,8.0,Hostel,5.5,Steady Moderate
+STU039,Varun Nambiar,21,Male,Biotechnology,4th Year,Semester VII,7.6,PG / Off-Campus,3.0,Night-Owl Procrastinator
+STU040,Anjali Mukherjee,20,Female,Computer Science,3rd Year,Semester V,8.8,Hostel,3.5,Exam-Sensitive
+STU041,Rishabh Dubey,19,Male,Mechanical Eng.,2nd Year,Semester III,7.5,Day Scholar,4.5,Steady Moderate
+STU042,Tara Subramanian,21,Female,Data Science & AI,4th Year,Semester VII,9.0,Hostel,5.0,Balanced Achiever
+STU043,Kunal Goswami,20,Male,Electronics & Comm.,3rd Year,Semester V,7.1,Hostel,2.0,High-Burnout Crunch
+STU044,Mihika Sinha,19,Non-Binary,Computer Science,2nd Year,Semester III,8.3,PG / Off-Campus,4.0,Exam-Sensitive
+STU045,Aryan Kulkarni,22,Male,Civil Eng.,4th Year,Semester VII,7.7,Day Scholar,5.0,Steady Moderate

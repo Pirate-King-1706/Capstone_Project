@@ -1,0 +1,65 @@
+================================================================================
+EVIDENCE-BASED HEALTHY STUDENT WELLNESS & STUDY-LOAD BENCHMARKS
+Samsung Solve for Tomorrow | Health & Education Stream
+Academic Health Benchmarks Reference Standard (Undergraduate Engineering)
+================================================================================
+
+1. SLEEP DURATION & CIRCADIAN CONSISTENCY
+   - Optimal Baseline: 7.0 - 9.0 hours per night (Target: 7.5 hours).
+   - Clinical Reference: National Sleep Foundation (NSF) & American Academy of Sleep
+     Medicine (AASM) Consensus Guidelines for Young Adults (18-25 years).
+   - Acute Deficit Threshold: < 6.0 hours per night.
+   - Cumulative Deficit Threshold: Greater than 5.0 hours cumulative weekly debt
+     correlates directly with a 38% decrease in working memory retention, slow
+     processing speed during algorithmic problem-solving, and emotional dysregulation.
+   - Sleep Midpoint Invariance: Sleeping within a 60-minute regular window improves
+     sleep architecture (slow-wave sleep and REM phases essential for neuroplasticity).
+
+2. SUSTAINABLE DAILY ACADEMIC WORKLOAD
+   - Optimal Baseline: 6.0 - 7.5 hours total academic load (Lectures + Active Study).
+   - Maximum Sustainable Limit: 8.5 hours/day during peak crunch / exam periods.
+   - Academic Ergonometric Standard: Calibrated against ECTS / AICTE credit-hour
+     frameworks (1 lecture hour = 1.5 to 2.0 self-study hours maximum).
+   - Diminishing Return Threshold: Cognitive yield and retention plummet after 4.5 hours
+     of solitary self-study without restorative recovery breaks.
+
+3. COGNITIVE FOCUS & STUDY PACING (DEEP WORK DISCIPLINE)
+   - Optimal Ratio: Focus Score >= 7.0 / 10; Efficiency Ratio >= 0.85.
+   - Methodological Standard: 50/10 or 25/5 Pomodoro Cycle. Maximum of three
+     uninterrupted 90-minute ultradian rhythm deep-work blocks per 24-hour cycle.
+   - Fatigue Indicator: Self-reported focus score dropping below 5.0 alongside
+     elevated study hours (>7.0h) is the cardinal signature of "Zombie Studying"
+     (compensatory time investment yielding sub-optimal neurological retention).
+
+4. NON-STUDY / RECREATIONAL SCREEN TIME
+   - Optimal Baseline: 1.5 - 2.0 hours maximum per day.
+   - Risk Threshold: > 3.5 hours of passive recreational screen exposure
+     (short-form video feeds, algorithmic feeds, late-night video gaming).
+   - "Revenge Bedtime Procrastination" Marker: Screen exposure between 11:00 PM and
+     2:00 AM suppresses pineal melatonin secretion by up to 50%, delaying sleep onset
+     latency by an average of 42 minutes and degrading REM sleep cycles.
+
+5. PHYSICAL ACTIVITY & MOVEMENT RECOVERY
+   - Optimal Baseline: Minimum 30 - 45 minutes of moderate-to-vigorous aerobic or
+     functional resistance activity per day (or 150+ minutes per week).
+   - Clinical Reference: World Health Organization (WHO) Guidelines on Physical
+     Activity and Sedentary Behaviour.
+   - Cognitive Impact: Moderate physical movement increases brain-derived neurotrophic
+     factor (BDNF), enhances hippocampal neurogenesis, and reduces circulating
+     cortisol by up to 25% post-study.
+
+6. CAFFEINE CONSUMPTION & SLEEP HYGIENE
+   - Optimal Baseline: 1 - 2 standard cups (approx. 100 - 200 mg caffeine) per day.
+   - Toxic Threshold: > 400 mg/day (4+ cups coffee/energy drinks).
+   - Half-Life Window: Caffeine has a biological half-life of 5.5 to 7 hours; zero
+     caffeine intake within 8 hours of intended bedtime is vital to preserve deep
+     slow-wave restorative sleep.
+
+7. COMPOSITE BURNOUT RISK INDEX (0-100 METRIC)
+   - Low Risk (0 - 39): Balanced equilibrium, sustainable workload, restorative sleep.
+   - Moderate Risk (40 - 69): Emergent strain, creeping sleep deficit, requires
+     preventive micro-habits and workload pacing.
+   - High Risk (70 - 100): Critical cognitive fatigue, severe sleep debt (<5.5h),
+     elevated stress (>=8), high risk of academic exhaustion. Requires immediate
+     recovery intervention.
+================================================================================
