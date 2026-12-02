@@ -130,3 +130,20 @@ Start-Process student_burnout_dashboard.html
 Use the **Inspect Student** dropdown or click any row in the **Cohort Burnout Triage Roster (All 45 Students)** to explore individual students, adjust their What-If simulator sliders, and view tailored coaching nudges.
 
 ---
+
+## 6. Two-Minute Live Demo Pitch & Walkthrough (Presentation Day)
+
+### [0:00 – 0:30] Hook & Cohort Problem
+> *"Good morning, judges. Across Indian engineering campuses, burnout hits silently during exam sprints. Today we present the **Student Study-Load & Burnout Check-In Dashboard**, tracking **45 students across 8,100 daily logs** under Samsung Solve for Tomorrow's Health & Education theme."*
+
+### [0:30 – 1:00] Cohort Triage & The "Zombie Study" Paradox
+*(Show the Cohort Triage Roster and filter by High Risk)*
+> *"Our CRISP-DM pipeline flags **12 High-Risk** and **22 Moderate-Risk** students this week. Looking at our case study **Aarav Sharma (STU001)**, his academic load jumped to ~10h/day while sleep fell to 5.0h. Because of sleep debt, his **Study Efficiency Ratio** collapsed by more than half—proof of 'Zombie Studying', where extra desk hours produce lower retention."*
+
+### [1:00 – 1:30] Interactive What-If Simulator
+*(Adjust sleep and study sliders in the What-If Simulator)*
+> *"By shifting Aarav's sliders from 5.0h sleep / 7.2h self-study to 7.5h sleep / 5.2h focused study, his predicted burnout score drops straight from High Risk into the Healthy Green Zone—showing students empirically that sleep protects exam performance."*
+
+### [1:30 – 2:00] Group-Validated AI & Actionable Impact
+*(Show the Model Footer and Personalized Coaching Plan)*
+> *"Validated strictly on unseen students via `GroupShuffleSplit`, our models achieve **97.0% accuracy** (Random Forest) and **99.8% accuracy** (Logistic Regression), powering 4 tailored non-medical recovery nudges for every single student in the cohort. Thank you!"*
